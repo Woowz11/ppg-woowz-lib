@@ -1,0 +1,18 @@
+{
+  "Name": "Woowz Library",
+  "Author": "Woowz11",
+  "Description": "Test",
+  "ModVersion": "0.0.1",
+  "GameVersion": "1.26.6",
+  "ThumbnailPath": "mod.png",
+  "EntryPoint": "Woowz.WoowzLib",
+  "Tags": [
+    "Utility"
+  ],
+  "Scripts": [
+    "Base.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null
+}
